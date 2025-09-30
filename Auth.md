@@ -42,7 +42,7 @@ Authorization: Bearer <access_token>
 
 ## Получение токенов (логин)
 
-**POST** `/token`
+**POST** `/login`
 
 Авторизация по email + пароль. Возвращает пару токенов.
 
